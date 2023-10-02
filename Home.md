@@ -137,12 +137,13 @@ P.P.S. หากมีข้อผิดพลาดประการใดจ�
 
 
 # PLAY GAME
+สามารถเล่นหรือดาวน์โหลดได้จากลิ้งค์ด่านล่างนี้
 * SING ver 1 👉 [SING1](https://scratch.mit.edu/projects/896684261)
 * SING ver 2 👉 [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti)
 * Play ground 👉 [playground](https://playground.raise.mit.edu/create/) 
 
 
-# competitive atmosphere
+# Competitive atmosphere
 ในการนำเสนองานครั้งสุดท้ายทางทีมผู้พัฒนาได้มีการจัดแข่งขันขึ้นเพื่อความบันเทิงและมีการมอบถ้วยรางวัลให้กับผู้เล่นที่มีแต้มสูงสุด 2 อันดับแรก และผู้เล่นที่มีการเล่นอันเป็นที่หน้าประทับใจของทีมงาน
 ![IMG_8039](https://github.com/Akkarapo/G4/assets/112610820/ef15ca80-e4a0-4747-9655-80271c1b5e5a)
 ![IMG_8031](https://github.com/Akkarapo/G4/assets/112610820/586669aa-1362-472d-8166-a76fa5b5d2af)
