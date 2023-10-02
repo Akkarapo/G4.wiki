@@ -108,6 +108,27 @@ SING ver 2 เป็นเกมที่เล่นบน Play ground 👉 [pl
 
 
 
+#DEVELOPER
+![แพ็กเกจ](https://github.com/Akkarapo/G4/assets/112610820/71f194e5-e507-43b1-8664-dd5e25e654a5)
+660610806 อัครพงษ์ กาปัญญา Oakkharaphong Garpanya
+* SING ver 1 : Project manager, Art director, Music director
+* SING ver 2 : Tester, AI Trainer
+***
+![มะพร้าว](https://github.com/Akkarapo/G4/assets/112610820/1057ce30-53c2-4050-accc-675779b7bf7d)
+660610757 ณัฐรดา หนูจิตร Natrada Nuchit
+* SING ver 1 : Head Coding
+* SING ver 2 : Project manager
+***
+![เต้ย](https://github.com/Akkarapo/G4/assets/112610820/0e1cd22a-ed62-4c53-a60f-b3b604212134)
+660610796 ศรัณย์ ไม้หอม Saran Maihom
+* SING ver 1 : Sub Coding, Tester
+* SING ver 2 : Head Coding
+***
+![ภูพิงค์2](https://github.com/Akkarapo/G4/assets/112610820/0dbaef24-52d8-4c78-9381-ae9dc1079b59)
+660610779 พิมลนาฏ แก้วบุตร Pimolnat Kaewboot
+* SING ver 1 : Sub Coding
+* SING ver 2 : Debugger , Tester
+
 # POSTSCRIPT
 
 P.S. SING เป็นเกมที่ทีมผู้สร้างพัฒนาใน scratch โดยมี 2 เวอร์ชั่นให้ผู้เล่นได้ทดลองเล่นได้แก่ เวอร์ชั่นที่ 1 คือการเล่นโดยใช้เสียง [SING1](https://scratch.mit.edu/projects/896684261) และเวอร์ชั่นที่ 2 คือการเล่นโด้วยใช้เสียงประกอบกับการใช้ท่าทางของผู้เล่น [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti) ทีมผู้สร้างหวังเป็นอย่างยิ่งว่า ผู้เล่นจะได้รับประสบการณ์ที่แปลกใหม่และเพลิดเพลินในการเล่น ทีมผู้สร้างตั้งใจทำเป็นอย่างมากจนได้เกมนี้ออกมา ขอขบคุณทุกคนในทีมที่ตั้งใจและสละเวลาในสร้างเกมนี้ขึ้นมา 
@@ -119,3 +140,15 @@ P.P.S. หากมีข้อผิดพลาดประการใดจ�
 * SING ver 1 👉 [SING1](https://scratch.mit.edu/projects/896684261)
 * SING ver 2 👉 [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti)
 * Play ground 👉 [playground](https://playground.raise.mit.edu/create/) 
+
+
+#competitive atmosphere
+ในการนำเสนองานครั้งสุดท้ายทางทีมผู้พัฒนาได้มีการจัดแข่งขันขึ้นเพื่อความบันเทิงและมีการมอบถ้วยรางวัลให้กับผู้เล่นที่มีแต้มสูงสุด 2 อันดับแรก และผู้เล่นที่มีการเล่นอันเป็นที่หน้าประทับใจของทีมงาน
+![IMG_8039](https://github.com/Akkarapo/G4/assets/112610820/ef15ca80-e4a0-4747-9655-80271c1b5e5a)
+![IMG_8031](https://github.com/Akkarapo/G4/assets/112610820/586669aa-1362-472d-8166-a76fa5b5d2af)
+![IMG_8034](https://github.com/Akkarapo/G4/assets/112610820/b9834782-fd88-48fe-b2d9-0a2c5f80de94)
+![IMG_8036](https://github.com/Akkarapo/G4/assets/112610820/10e184cf-6ee2-474f-94e6-c1808ad2d512)
+
+
+
+
