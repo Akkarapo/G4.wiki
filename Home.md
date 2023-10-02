@@ -27,16 +27,33 @@ SING ver 1 เป็นเกมที่เล่นบน scratch [SING1](http
 * Credit เพื่อไปยังหน้าผู้ที่มีส่วนร่วมในการสร้างเกมนี้ออกมา
 
 ![Menu_2](https://github.com/Akkarapo/G4/assets/112610820/8d7f21cd-7073-4b00-baac-d6610930c3db)
-Setting page
+               Setting page
 ![Credit](https://github.com/Akkarapo/G4/assets/112610820/dc577a0a-f743-4502-9634-a1e6f3149c9e)
-Credit page
+               Credit page
 
 ![Level_3](https://github.com/Akkarapo/G4/assets/112610820/29ba8408-6432-467d-8e04-7161523883be)
 หน้าเลือกระดับความยาก จะประกอบไปด้วยปุ่ม
 * Easy เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 1
 * Normal เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 2
 * Hard เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 3
-* Back เพื่อย้อนกลับไปยังหน้า Menu
+* Back เพื่อย้อนกลับไปยังหน้า Menu 
+
+### Map in VOLUME
+![ALL01](https://github.com/Akkarapo/G4/assets/112610820/1f7c5f61-b486-42d5-ae94-2f20f8de0ff2)
+Map 1 : A forest devoid of life
+ในด่านนี้ผู้เล่นต้องเคลื่อนที่โดยใช้เสียงเพื่อลอยไปข้างหน้าและผ่านสิ่งกีดขวางต่างๆ ยิ่งผู้เล่นเปร่งเสียงดังแค่ไหน ตัวละครจะลอยขึ้นสูงขึ้นเท่านั้น และเก็มจะจบลงเมื่อผู้เล่นล่วงลงด้านล่างหรือแพ้บอส
+![Boss_1](https://github.com/Akkarapo/G4/assets/112610820/836025c1-3abf-46cf-a4a6-14cb2887c9bc)
+Map 1 Boss : Red Eye Frog
+บอสตัวนี้มีความสามารถในการยิ่งแสงออกจากดวงตาและมีการโจมตี 2 รูปแบบคือ การยิงแสงไล่จากซ้ายไปขวา และการยิงแสงในสุดที่เครื่องหมายแจ้งเตือนแสดง เมื่อผู้เล่นโดนลำแสงจะถือว่าผู้เล่นตายและเกมจะจบลง โดยในการสู้บอสจะมีประตูที่ด้านซ้ายสุดและขวาสุดของจอในขณะที่ต่อสู้กับบอสประจำด่านนั้นๆ เมื่อผู้เล่นเดินเข้าประตูด่านขวา ประตูด้านขวาจะพาผู้เล่นกลับมายังประตูด้านซ้าย
+![Boss_5](https://github.com/Akkarapo/G4/assets/112610820/d4e3354e-61fb-451b-a03b-ed77b62f54ae)
+               ประตูมิติ
+และด้านบนของจอในขณะที่ทำการต่อสู้กับบอสจะปรากฎแถบแสดงชื่อและเลือดของบอส เมื่อบอสตายเกมจะทำการสุ่มด่านต่อไปมาให้ผู้เล่นได้เล่นต่อไป
+![HP](https://github.com/Akkarapo/G4/assets/112610820/f6ffdf6f-9132-44c1-b777-54b47ef63848)
+               แถบแสดงชื่อและเลือดของบอส
+โดยการโจมตีบอสผู้เล่นต้องเก็บสิ่งที่เรียกว่ากุญแจซอล เพื่อปลดล็อคพลังเสียงซึ่งในขณะที่เก็บ ผู้เล่นจะต้องพยายามเปร่งเสียงให้ดังที่สุด ยิ่งเสียงดังมากแค่ไหนเลือดของบอสก็จะลดลงมากเช่นนั้น
+![กุญแจซอล](https://github.com/Akkarapo/G4/assets/112610820/7c33cc03-9538-4773-a5c1-ade7d422d710)
+               กุญแจซอล
+
 
 
 # POSTSCRIPT
@@ -47,6 +64,6 @@ P.P.S. หากมีข้อผิดพลาดประการใดจ�
 
 
 # PLAY GAME
-## SING ver 1 [SING1](https://scratch.mit.edu/projects/896684261)
-## SING ver 2 [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti)
-## Play ground [playground](https://playground.raise.mit.edu/create/) 
+* SING ver 1 👉 [SING1](https://scratch.mit.edu/projects/896684261)
+* SING ver 2 👉 [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti)
+* Play ground 👉 [playground](https://playground.raise.mit.edu/create/) 
