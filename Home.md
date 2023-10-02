@@ -11,12 +11,42 @@ _Song_ และเราต้องพบกับอุปสรรคต่�
 
 ![M_01](https://github.com/Akkarapo/G4/assets/112610820/a1f1e77a-2177-497e-843e-0a136030d74e)
 
+
+
 # TUTORIAL
 
 SING เป็นเกมที่ใช้เสียงในการเล่น การเคลื่อนไหว หรือแม้กระทั่งการโจมตีบอสหรือเหล่า High จะขึ้นอยู่กับความดังเสียงของผู้เล่นทั้งหมด
+
+## SING ver 1
+
+SING ver 1 เป็นเกมที่เล่นบน scratch [SING1](https://scratch.mit.edu/projects/896684261) โดยใช้เสียงในการเล่นเป็นหลัก ซึ่งประกอบด้วย
+![Menu](https://github.com/Akkarapo/G4/assets/112610820/754689a5-a140-4fa8-b454-4523502c675d)
+หน้า Menu ที่จะมีปุ่ม
+* Start เพื่อไปยังหน้าเลือกระดับความยาก
+* Setting เพื่อไปยังหน้าปรับระดับเสียงของเพลงพื้นหลังของเกม และปรับความไวต่อเสียงของไมค์
+* Credit เพื่อไปยังหน้าผู้ที่มีส่วนร่วมในการสร้างเกมนี้ออกมา
+
+![Menu_2](https://github.com/Akkarapo/G4/assets/112610820/8d7f21cd-7073-4b00-baac-d6610930c3db)
+Setting page
+![Credit](https://github.com/Akkarapo/G4/assets/112610820/dc577a0a-f743-4502-9634-a1e6f3149c9e)
+Credit page
+
+![Level_3](https://github.com/Akkarapo/G4/assets/112610820/29ba8408-6432-467d-8e04-7161523883be)
+หน้าเลือกระดับความยาก จะประกอบไปด้วยปุ่ม
+* Easy เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 1
+* Normal เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 2
+* Hard เพื่อเริ่มเกมและมีประดับความอยากที่ระดับ 3
+* Back เพื่อย้อนกลับไปยังหน้า Menu
 
 
 # POSTSCRIPT
 
 P.S. SING เป็นเกมที่ทีมผู้สร้างพัฒนาใน scratch โดยมี 2 เวอร์ชั่นให้ผู้เล่นได้ทดลองเล่นได้แก่ เวอร์ชั่นที่ 1 คือการเล่นโดยใช้เสียง [SING1](https://scratch.mit.edu/projects/896684261) และเวอร์ชั่นที่ 2 คือการเล่นโด้วยใช้เสียงประกอบกับการใช้ท่าทางของผู้เล่น [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti) ทีมผู้สร้างหวังเป็นอย่างยิ่งว่า ผู้เล่นจะได้รับประสบการณ์ที่แปลกใหม่และเพลิดเพลินในการเล่น ทีมผู้สร้างตั้งใจทำเป็นอย่างมากจนได้เกมนี้ออกมา ขอขบคุณทุกคนในทีมที่ตั้งใจและสละเวลาในสร้างเกมนี้ขึ้นมา 
 P.P.S. หากมีข้อผิดพลาดประการใดจึงขออภัยมา ณ ที่นี้ ขอให้ผู้เล่นสนุกกับการเล่นเกม!!!
+
+
+
+# PLAY GAME
+SING ver 1 [SING1](https://scratch.mit.edu/projects/896684261)
+SING ver 2 [SING2](https://o365cmu-my.sharepoint.com/:f:/g/personal/oakkharaphong_g_cmu_ac_th/EkA_g--SYxBEhzunskyM6E8BFKmHkXCXrea8QYW25KDyHw?e=mWL2Ti)
+Play ground [playground](https://playground.raise.mit.edu/create/) 
