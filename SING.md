@@ -125,7 +125,7 @@ SING ver 2 เป็นเกมที่เล่นบน Play ground 👉 [pl
 * SING ver 2 : Head Coding
 ***
 ![ภูพิงค์2](https://github.com/Akkarapo/G4/assets/112610820/0dbaef24-52d8-4c78-9381-ae9dc1079b59)
-660610779 พิมลนาฏ แก้วบุตร Pimolnat Kaewboot
+660610779 พิมลนาฏ แก้วบุตร Pimolnat Kaewboot 
 * SING ver 1 : Sub Coding
 * SING ver 2 : Debugger , Tester
 
