@@ -148,6 +148,7 @@ P.P.S. หากมีข้อผิดพลาดประการใดจ�
 ![IMG_8031](https://github.com/Akkarapo/G4/assets/112610820/586669aa-1362-472d-8166-a76fa5b5d2af)
 ![IMG_8034](https://github.com/Akkarapo/G4/assets/112610820/b9834782-fd88-48fe-b2d9-0a2c5f80de94)
 ![IMG_8036](https://github.com/Akkarapo/G4/assets/112610820/10e184cf-6ee2-474f-94e6-c1808ad2d512)
+![image](https://github.com/Akkarapo/G4/assets/112610820/09b00b31-1f2a-4058-b4bc-5a0fe72bcd44)
 
 
 
