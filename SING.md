@@ -108,7 +108,7 @@ SING ver 2 เป็นเกมที่เล่นบน Play ground 👉 [pl
 
 
 
-#DEVELOPER
+# DEVELOPER
 ![แพ็กเกจ](https://github.com/Akkarapo/G4/assets/112610820/71f194e5-e507-43b1-8664-dd5e25e654a5)
 660610806 อัครพงษ์ กาปัญญา Oakkharaphong Garpanya
 * SING ver 1 : Project manager, Art director, Music director
