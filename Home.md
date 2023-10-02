@@ -142,7 +142,7 @@ P.P.S. หากมีข้อผิดพลาดประการใดจ�
 * Play ground 👉 [playground](https://playground.raise.mit.edu/create/) 
 
 
-#competitive atmosphere
+# competitive atmosphere
 ในการนำเสนองานครั้งสุดท้ายทางทีมผู้พัฒนาได้มีการจัดแข่งขันขึ้นเพื่อความบันเทิงและมีการมอบถ้วยรางวัลให้กับผู้เล่นที่มีแต้มสูงสุด 2 อันดับแรก และผู้เล่นที่มีการเล่นอันเป็นที่หน้าประทับใจของทีมงาน
 ![IMG_8039](https://github.com/Akkarapo/G4/assets/112610820/ef15ca80-e4a0-4747-9655-80271c1b5e5a)
 ![IMG_8031](https://github.com/Akkarapo/G4/assets/112610820/586669aa-1362-472d-8166-a76fa5b5d2af)
