@@ -110,22 +110,22 @@ SING ver 2 เป็นเกมที่เล่นบน Play ground 👉 [pl
 
 # DEVELOPER
 ![แพ็กเกจ](https://github.com/Akkarapo/G4/assets/112610820/71f194e5-e507-43b1-8664-dd5e25e654a5)
-*660610806 อัครพงษ์ กาปัญญา Oakkharaphong Garpanya
+* 660610806 อัครพงษ์ กาปัญญา Oakkharaphong Garpanya
 * SING ver 1 : Project manager, Art director, Music director
 * SING ver 2 : Tester, AI Trainer
 ***
 ![มะพร้าว](https://github.com/Akkarapo/G4/assets/112610820/1057ce30-53c2-4050-accc-675779b7bf7d)
-*660610757 ณัฐรดา หนูจิตร Natrada Nuchit
+* 660610757 ณัฐรดา หนูจิตร Natrada Nuchit
 * SING ver 1 : Head Coding
 * SING ver 2 : Project manager
 ***
 ![เต้ย](https://github.com/Akkarapo/G4/assets/112610820/0e1cd22a-ed62-4c53-a60f-b3b604212134)
-*660610796 ศรัณย์ ไม้หอม Saran Maihom
+* 660610796 ศรัณย์ ไม้หอม Saran Maihom
 * SING ver 1 : Sub Coding, Tester
 * SING ver 2 : Head Coding
 ***
 ![ภูพิงค์2](https://github.com/Akkarapo/G4/assets/112610820/0dbaef24-52d8-4c78-9381-ae9dc1079b59)
-*660610779 พิมลนาฏ แก้วบุตร Pimolnat Kaewboot 
+* 660610779 พิมลนาฏ แก้วบุตร Pimolnat Kaewboot 
 * SING ver 1 : Sub Coding
 * SING ver 2 : Debugger , Tester
 
